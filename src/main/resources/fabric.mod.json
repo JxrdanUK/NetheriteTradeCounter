@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "netheritecount",
+  "version": "${version}",
+  "name": "Netherite Trade Counter",
+  "description": "Adds up all the netherite blocks, ingots, scrap and ancient debris in a /trade menu (shulkers too) and shows each side as one number in ingots or debris.",
+  "authors": ["Jordan"],
+  "license": "MIT",
+  "icon": "assets/netheritecount/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.netheritecount.NetheriteCountClient"]
+  },
+  "mixins": ["netheritecount.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

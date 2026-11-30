@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.netheritecount.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["ContainerScreenAccessor"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
